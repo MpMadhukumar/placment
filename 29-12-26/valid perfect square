@@ -1,0 +1,18 @@
+class Solution {
+    public boolean isPerfectSquare(int num) {
+        int target =num;
+        int i;
+        if(num==1){
+            return true;
+        }
+        for(i=0;i<=num/2;i++){
+            long square=(long)i*i;
+                if(square==target){
+                return true;
+            }
+        }
+        
+        return false;
+        
+    }
+}
