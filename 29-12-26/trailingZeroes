@@ -1,0 +1,25 @@
+class Solution {
+    public int trailingZeroes(int n) {
+        int fact=1;
+        int digit;
+        int count=0;
+        if(n<=0){
+            return 0;
+        }
+        while(n>0){
+            fact=fact*n;
+            n--;
+        }
+        while(fact>0){
+        digit=fact%10;
+        if(digit==0){
+            count++;
+        }else{
+            break;
+        }
+        fact=fact/10;
+        }
+        return count;
+
+    }
+}
